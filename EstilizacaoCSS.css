@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, rgb(68, 70, 230), rgb(255, 240, 240));
+    text-shadow: 1px 1px 0 black;
+}
+
+header h1 {
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+header p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+header nav ul li a {
+    color: rgb(0, 255, 64);
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+
+label {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 5px;
+    text-align: right;
+}
+
+a:hover {
+    color: aqua;
+    text-decoration: underline;
+}
